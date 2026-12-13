@@ -30,7 +30,7 @@ const experience = [
   {
     company: "Schooglink",
     title: "Freelance Go Developer",
-    period: "Sep 2024 – Present",
+    period: "Sep 2024 – Jun 2025",
     highlights: [
       "Built a Google Vertex AI pipeline to process scanned exam papers from Cloud Storage and transform them into structured, categorized JSON outputs.",
       "Designed and shipped Go REST APIs for session handling, analytics, student progress tracking, and PostgreSQL-backed workflows.",
